@@ -1,0 +1,46 @@
+# Release packaging outputs
+dist/
+
+# Local private project tracking & draft notes (not published)
+project-docs/
+vd-ticket-kit/FEATURE_ISSUE_DRAFT.md
+vd-ticket-kit/BUG_ISSUE_FORCED_WAKE.md
+
+# V1 legacy prototype files (superseded by V2 zero-intrusion hook; kept locally only)
+vd-ticket-kit/mac/gen_assets.swift
+vd-ticket-kit/pw4/install-hook.sh
+vd-ticket-kit/pw4/uninstall-hook.sh
+vd-ticket-kit/pw4/vd-ticket.c
+vd-ticket-kit/assets/layout.meta
+
+# macOS / editor
+.DS_Store
+*.swp
+*~
+
+# APK build outputs and signing keys
+vd-ticket-kit/apk/build/
+vd-ticket-kit/apk/*.apk
+vd-ticket-kit/apk/*.idsig
+vd-ticket-kit/apk/*.keystore
+
+# Compiled binaries
+vd-ticket-kit/v2/vd-ticket-pw4
+vd-ticket-kit/pw4/vd-ticket
+vd-ticket-kit/pw4/vd-ticket-mac
+
+# Local caches, probes, and render test images
+vd-ticket-kit/v2/cache/
+vd-ticket-kit/probe/
+vd-ticket-kit/test_*.png
+
+# Local raw/mask/atlas assets (bing.raw is user-generated per README)
+vd-ticket-kit/assets/*.raw
+vd-ticket-kit/assets/*.mask
+vd-ticket-kit/assets/*.atlas
+
+# Personal secrets & runtime ledger/cache files (v0.0.1 has no cloud calibration; kept to prevent accidental commits)
+weread.key
+reading_ledger.dat
+weread_cloud.txt
+*.tmp
