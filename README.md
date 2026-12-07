@@ -139,3 +139,4 @@ python3 -c 'from PIL import Image, ImageOps; open("bing.raw", "wb").write(ImageO
 - 本项目以 **GNU General Public License v3.0 or later（GPL-3.0-or-later）** 开源，详见 [LICENSE](LICENSE)。
 - 捆绑的第三方组件（SQLite Amalgamation、stb_image、stb_truetype）归属与许可详见 [THIRD_PARTY.md](THIRD_PARTY.md)。
 - 感谢 [VeraDroid](https://github.com/xyc0677/veradroid) 上游作者合入通用 `saver_try_hook()` 外部屏保渲染契约，让社区扩展包能够与主线彻底解耦。
+- 感谢 KOReader 社区的 [月读（AnkioTomas/moon）](https://github.com/AnkioTomas/moon) 插件在锁屏书票 / 极简阅读小票设计思路上提供的灵感启发（本项目为面向 VeraDroid + 微信读书的独立 C/Java 重写实现）。
